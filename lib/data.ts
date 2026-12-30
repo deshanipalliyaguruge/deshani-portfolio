@@ -41,9 +41,9 @@ export const experiencesData = [
     date: "2022 - 2026",
     icon: React.createElement(LuGraduationCap),
     points: [
-      "Expected graduation: Jul 2026.",
-      "CGPA: 3.61 / 4.0, with Dean's List recognition for Semester 3 and 4.",
-      "Final Year Research: Trilingual PII Detection Redaction Middleware for LLM Security.",
+      "Graduated with Second Class Upper Division honours.",
+      "CGPA: 3.67 / 4.0, with Dean's List recognition for Semesters 3, 4, and 7.",
+      "Final Year Research: Sinhala-Based PII Pseudonymization System for the Banking Domain.",
     ],
   },
   {
@@ -53,22 +53,43 @@ export const experiencesData = [
     date: "Feb 2025 - Sept 2025",
     icon: React.createElement(CgWorkAlt),
     points: [
-      "Developed and maintained scalable backend services using ASP.NET Core 8.0, ADO.NET, and Microsoft SQL Server.",
-      "Built responsive and high-performance web interfaces using Next.js, Redux Toolkit, and Tailwind CSS.",
-      "Deployed applications to Microsoft Azure and managed cloud resources for smooth production releases.",
-      "Collaborated within an agile team using Bitbucket, branching strategies, and peer code reviews.",
-      "Contributed to production systems including a POS platform and a Petrol Shed Management System.",
+      "Developed RESTful APIs using ASP.NET Core, ADO.NET, and SQL Server for orders, payments, inventory, products, employees, and reporting.",
+      "Optimized SQL queries, stored procedures, views, and transactions, including bulk operations for data-intensive workflows.",
+      "Implemented JWT authentication, role-based access control, SMS verification, activity logging, and centralized exception handling with real-time Discord notifications.",
+      "Built responsive modules using Next.js, TypeScript, Redux Toolkit, and Tailwind CSS, integrating forms, search, filtering, pagination, and report exports.",
+      "Developed POS and e-commerce inventory synchronization and supported Azure deployments, UAT, Postman documentation, Bitbucket code reviews, testing, and client collaboration.",
     ],
   },
 ] as const;
  
 export const projectsData = [
   {
-    id: "construction-project-management",
-    title: "A project management system designed for construction companies",
+    id: "cloudmart",
+    title: "CloudMart - Cloud-Native E-Commerce Platform",
     description:
-      "A project management system designed for construction companies to effectively oversee their projects nationwide.",
-    tags: ["React", "Spring Boot", "MySQL", "Tailwind", "AWS"],
+      "A five-service e-commerce platform deployed to Amazon EKS, with Terraform infrastructure and GitHub Actions pipelines for testing, Trivy security scanning, image publishing, and deployment.",
+    tags: ["AWS", "Terraform", "Kubernetes", "Docker", "GitHub Actions", "Python/Flask", "Node.js/Express", "React", "PostgreSQL"],
+  },
+  {
+    id: "voxstream",
+    title: "VoxStream - Multilingual Speech-to-Text Application",
+    description:
+      "A CPU-based speech-to-text system for English, Mandarin, and Indonesian using quantized Qwen3-ASR and C++ inference. Supports asynchronous audio streaming and concurrent sessions, with approximately 7-second median first-text latency across 60 samples and 24 automated tests.",
+    tags: ["Python", "FastAPI", "JavaScript", "WebSockets", "AsyncIO", "C++", "Qwen3-ASR", "GGML"],
+  },
+  {
+    id: "plant-sales-test-automation",
+    title: "Automated Testing Framework - Plant Sales Management System",
+    description:
+      "An end-to-end framework automating 130 UI, API, database, authentication, and access-control scenarios, with reusable Page Object Model components, MySQL validation, and Allure reporting.",
+    tags: ["Cypress", "JavaScript", "Cucumber", "Gherkin", "REST APIs", "MySQL", "Allure"],
+  },
+  {
+    id: "construction-project-management",
+    title: "Construction Project Management System",
+    description:
+      "An LSEG-mentored full-stack system for projects, tasks, employee assignments, inventory, and client feedback, with Spring Security JWT authentication and React dashboards.",
+    tags: ["React", "Spring Boot", "Spring Data JPA", "Spring Security", "MySQL", "Tailwind CSS", "Azure"],
     imageUrl: cmsImg,
   },
   {
@@ -96,10 +117,10 @@ export const projectsData = [
     imageUrl: doodleImg,
   },
   {
-    id: "trilingual-pii-redaction",
-    title: "Trilingual PII Detection Redaction Middleware for LLM Security",
+    id: "sinhala-pii-pseudonymization",
+    title: "Sinhala-Based PII Pseudonymization System for the Banking Domain",
     description:
-      "A middleware system to detect and redact PII in Sinhala, code-mixed Sinhala + English, and Singlish LLM prompts.",
+      "Final-year research using a hybrid NLP pipeline for Sinhala, Singlish, and code-mixed text. Fine-tuned XLM-RoBERTa on 118,759 BIO-annotated sentences, achieving 87% F1 for morphological detection, and integrated ByT5 for normalization across 30 suffixes.",
     tags: ["Python", "PyTorch", "HuggingFace", "ByT5", "XLM-Roberta"],
   },
   {
@@ -126,29 +147,13 @@ export const projectsData = [
 ] as const;
 
 export const skillsData = [
-  "Java",
-  "C#",
-  "C",
-  "JavaScript",
-  "TypeScript",
-  "ReactJS",
-  "Next.js",
-  "Redux Toolkit",
-  "Tailwind CSS",
-  "HTML",
-  "Framer Motion",
-  "MUI",
-  "Spring Boot",
-  "ASP.NET Core 8.0",
-  "ADO.NET",
-  "MySQL",
-  "MSSQL",
-  "Git",
-  "Bitbucket",
-  "Microsoft Azure",
-  "Cypress",
-  "Cucumber (BDD)",
-  "Postman",
-  "Figma",
-  "Trello",
+  "C#", "Java", "C", "JavaScript", "TypeScript", "Python",
+  "React.js", "Next.js", "Redux Toolkit", "Tailwind CSS", "HTML", "CSS",
+  "ASP.NET Core", "ADO.NET", "Spring Boot", "FastAPI",
+  "MySQL", "Microsoft SQL Server", "PostgreSQL",
+  "AWS", "Azure", "Docker", "Kubernetes", "Terraform", "GitHub Actions", "Git", "Bitbucket",
+  "Postman", "Figma", "Cypress", "Cucumber (BDD)",
+  "PyTorch", "Hugging Face", "XLM-RoBERTa", "ByT5",
+  "OOP", "SOLID Principles", "Design Patterns", "Microservices", "REST APIs", "WebSockets",
+  "Framer Motion", "MUI", "Trello",
 ] as const;

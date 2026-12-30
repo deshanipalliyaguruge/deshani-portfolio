@@ -52,7 +52,7 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0 }}
       >
         <span className="font-bold">Hello, I&apos;m Deshani.</span> I&apos;m a{" "}
-        <span className="font-bold">full-stack developer</span> focused on
+        <span className="font-bold">Full-Stack Software Engineer</span> focused on
         building modern, reliable web experiences.
       </motion.h1>
 

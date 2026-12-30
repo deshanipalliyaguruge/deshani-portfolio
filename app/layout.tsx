@@ -14,7 +14,7 @@ const montserrat = Montserrat({
 
 export const metadata = {
   title: "Deshani | Personal Portfolio",
-  description: "Deshani is a IT undergraduate.",
+  description: "Deshani Palliyaguruge is a Full-Stack Software Engineer and University of Moratuwa Information Technology graduate, building reliable web applications and cloud-native systems.",
 };
 
 export default function RootLayout({

@@ -21,14 +21,13 @@ export default function About() {
       relative  hover:bg-gray-200 transition sm:group-even:pl-8 dark:text-white dark:bg-white/10 dark:hover:bg-white/20 p-8" >
       <SectionHeading>About me</SectionHeading>
       <p className="mb-3">
-      A passionate and enthusiastic undergraduate committed
-       to achieving goals through smart work and readiness to
-        tackle any challenge. As a responsible team player
-         with strong and friendly leadership qualities, 
-         I possess good team spirit and adaptability. I am 
-         seeking an opportunity as a software engineer intern
-          to apply and explore both existing and emerging
-           technologies in the field of Information Technology.
+        I am a Full-Stack Software Engineer and Information Technology graduate
+        from the University of Moratuwa with Second Class Upper Division honours.
+        I build client-facing web applications using ASP.NET Core, Next.js,
+        TypeScript, and SQL Server. My experience includes cloud-native
+        architectures, microservices, and DevOps practices with AWS, Azure,
+        Docker, Kubernetes, Terraform, and CI/CD pipelines. I am passionate
+        about building scalable, maintainable, and reliable software solutions.
       </p>
 
       <p>
